@@ -40,3 +40,8 @@ Thumbs.db
 .actrc*
 
 __pycache__/
+
+# Environment variables (never commit secrets)
+.env
+.env.*
+!.env.example
